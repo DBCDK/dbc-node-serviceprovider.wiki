@@ -28,3 +28,5 @@ The transform should log
 * all requests
 * all responses (is this too much?)
 
+## Questions
+How do we handle different search profiles in provider
