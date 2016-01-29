@@ -28,5 +28,9 @@ The transform should log
 * all requests
 * all responses (is this too much?)
 
-## Questions
-How do we handle different search profiles in provider
+## Open Questions
+* how to validate input and output
+
+## Possible Solutions
+* GraphQl
+* Schema-js
